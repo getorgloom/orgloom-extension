@@ -59,7 +59,13 @@ test('hostile record values stay data in the actual connected canvas and record 
     await page.goto(origin);
     await page.waitForSelector('.record-card[data-rec-id="1"]',{timeout:15000});
     for (let i=0;i<payloads.length;i++) {
-      await page.locator(`.record-card[data-rec-id="${i+1}"] .record-title`).dblclick();
+      const card=page.locator(`.record-card[data-rec-id="${i+1}"]`);
+      if(i===1){
+        await card.dispatchEvent('contextmenu', {button:2});
+        await page.locator('.card-more-popup [data-card-action="edit"]').click({timeout:5000});
+      }else{
+        await card.locator('.record-title').dblclick();
+      }
       const editor=page.locator('.modal.is-inline').last();
       await editor.locator('.field[data-field="Name"] input').waitFor({timeout:7000});
       assert.equal(await editor.locator('.field[data-field="Name"] input').inputValue(),payloads[i]);
@@ -119,7 +125,7 @@ test('hostile record values stay data in the actual connected canvas and record 
     });
     assert.ok(logs.includes('OL_SECURITY_MONITOR_CONTROL'));
     assert.equal(await page.evaluate(()=>window.__cspExecuted),undefined);
-    fs.writeFileSync(path.join(root,'test-results/security/browser-final.json'),JSON.stringify({payloads:payloads.length,surfaces:['record cards','record editors','JSON imports','CSV imports','migration decisions','migration field differences','malformed JSON errors','identity bootstrap'],executedPayloads:0,unexpectedNetwork:network,unhandledErrors:errors},null,2));
+    fs.writeFileSync(path.join(root,'test-results/security/browser-final.json'),JSON.stringify({payloads:payloads.length,surfaces:['record cards','record-card actions','record editors','JSON imports','CSV imports','migration decisions','migration field differences','malformed JSON errors','identity bootstrap'],executedPayloads:0,unexpectedNetwork:network,unhandledErrors:errors},null,2));
   } finally {await browser?.close();await new Promise(r=>server.close(r));f.api.dispose();}
 });
 

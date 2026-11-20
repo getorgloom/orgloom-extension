@@ -15,6 +15,8 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 if (Object.keys(hashes).length !== Object.keys(manifest.files).length || Object.entries(hashes).some(([key, value]) => manifest.files[key] !== value)) throw new Error('Pinned upstream source differs from manifest. Review the update explicitly.');
 const media = path.join(root, 'media');
 fs.mkdirSync(media, { recursive: true });
+// Older builds copied this hosted documentation asset into the webview.
+fs.rmSync(path.join(media, 'js/vendor/mermaid.min.js'), { force: true });
 fs.cpSync(path.join(upstream, 'packages/canvas/src/public'), media, { recursive: true });
 for (const [name, file] of [['cytoscape', 'dist/cytoscape.umd.js'], ['cytoscape-node-html-label', 'dist/cytoscape-node-html-label.min.js']]) {
   const target = path.join(media, 'vendor', name, file);
