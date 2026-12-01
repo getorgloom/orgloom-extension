@@ -5,7 +5,7 @@
   "version": "0.9.47",
   "publisher": "GreyloopCodingLLC",
   "private": true,
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "Apache-2.0",
   "engines": {
     "vscode": "^1.100.0"
   },

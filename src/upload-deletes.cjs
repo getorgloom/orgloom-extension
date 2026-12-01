@@ -1,5 +1,5 @@
 'use strict';
-// Adapted from Org Loom canvas upload-deletes.js (PolyForm Internal Use 1.0.0).
+// Adapted from Org Loom canvas upload-deletes.js (Apache-2.0).
 // Keep the same dependency scheduling as the hosted app.
 const formatUploadError = error => String(error?.message || 'Salesforce delete failed.').slice(0,1000);
 

@@ -114,4 +114,4 @@ Report bugs through [GitHub Issues](https://github.com/j-orgloom/orgloom-extensi
 
 Learn how the extension protects your connection and handles your data in the [extension security guide](https://orgloom.com/docs/security-and-data?version=vscode).
 
-See [CHANGELOG.md](CHANGELOG.md) for release notes. Org Loom extension code uses the [PolyForm Internal Use License 1.0.0](LICENSE), matching the canvas license. Third-party dependencies retain their own licenses.
+See [CHANGELOG.md](CHANGELOG.md) for release notes. Org Loom extension code uses the [Apache License 2.0](LICENSE), matching the canvas license. Third-party dependencies retain their own licenses.

@@ -1,4 +1,4 @@
-// Adapted from Org Loom canvas core canvas-routes.js; PolyForm Internal Use 1.0.0.
+// Adapted from Org Loom canvas core canvas-routes.js; Apache-2.0.
 function _maskSoqlSkeleton(soql) {
 	const out = String(soql).split('');
 	const n = out.length;

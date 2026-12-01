@@ -7,7 +7,7 @@
   ],
   "importedAt": "2026-11-19T18:57:41.009Z",
   "files": {
-    "packages/canvas/LICENSE": "b32ae175f8cd5e1bcb4133a9ac9de3becdb86a3aa12c5972bccc55ee6ddc48c0",
+    "packages/canvas/LICENSE": "7ac9cc4cb65449202c801112f882b145e7b29d1174d1d0041fa578e39f746908",
     "packages/canvas/src/public/css/app.css": "b4cbef1ec81f9430f27207652bb62d1f3919e1cbd72e45f1a30ad523edfb2d33",
     "packages/canvas/src/public/img/brand/icon-256.png": "14d244b2b9dba7ffeae417bee79aa03c30bbffa70f2f95f03edefdb91325851b",
     "packages/canvas/src/public/img/brand/icon-256.svg": "e91727e0da3e368448d24d8e8fb2ff4f7e3e3cadd9222a740c1de49b8e996099",
@@ -93,5 +93,11 @@
     "packages/canvas/src/public/js/upload-modal.js": "8dc64a5d4c10a69b8638d90b80192fc82de713846f3e9cd3965f700348ae8a01",
     "packages/canvas/src/public/js/value-compare.js": "ed80dd2e4b9ff9ef64ba92256faeab9c03bc72dca887cc76ff03c8ecd1811be7",
     "packages/canvas/src/views/index.ejs": "5e742b2fb40dff24a17d86223a36a348e6cd4330498b3680cf326023bdad0337"
+  },
+  "licenseUpdate": {
+    "date": "2026-12-01",
+    "license": "Apache-2.0",
+    "source": "packages/canvas/LICENSE",
+    "note": "License-only update; runtime source remains at the recorded snapshot."
   }
 }

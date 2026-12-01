@@ -1,4 +1,4 @@
-// Adapted from Org Loom canvas core sf-soql.js; PolyForm Internal Use 1.0.0.
+// Adapted from Org Loom canvas core sf-soql.js; Apache-2.0.
 // Safe SOQL value formatting and field eligibility checks for every generated WHERE clause.
 function escapeSoqlLiteral(value) {
 	if (value == null) {

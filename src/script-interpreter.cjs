@@ -1,4 +1,4 @@
-// Adapted from the pinned canvas bulk-script.js interpreter; PolyForm Internal Use 1.0.0.
+// Adapted from the pinned canvas bulk-script.js interpreter; Apache-2.0.
 'use strict';
 			function _bsBuildHelpers() {
 				const isBlank = (s) => s == null || String(s).trim() === '';

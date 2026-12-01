@@ -1,4 +1,4 @@
-// Adapted from Org Loom canvas core soql-import-results.js; PolyForm Internal Use 1.0.0.
+// Adapted from Org Loom canvas core soql-import-results.js; Apache-2.0.
 // Preserve nested query structure instead of matching FROM clauses with a flat regex.
 class SoqlImportError extends Error {
 	constructor(error, message) {

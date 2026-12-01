@@ -21,7 +21,7 @@ The existing canvas screens use local extension-host implementations. Reads use 
 
 ## Source isolation
 
-The pure query parser/flattening, search/literal helpers and object policy were adapted from the local canvas core into src/soql-import-results.cjs, src/sf-soql.cjs and src/soql-policy.cjs under the existing PolyForm Internal Use license. The pinned vendor snapshot and original hosted repository are unchanged.
+The pure query parser/flattening, search/literal helpers and object policy were adapted from the local canvas core into src/soql-import-results.cjs, src/sf-soql.cjs and src/soql-policy.cjs and are now licensed under Apache 2.0. The runtime code in the pinned vendor snapshot is unchanged; its canvas license has been updated to Apache 2.0.
 
 ## Verification
 
